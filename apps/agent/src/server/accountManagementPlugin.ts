@@ -1,5 +1,5 @@
 import { defineDkgPlugin } from "@dkg/plugins";
-import { openAPIRoute, z } from "@dkg/plugin-swagger";
+import { openAPIRoute, z } from "@dkg/plugin-swagger/dist";
 
 export type AccountManagementProvider = {
   generateCode: (email: string) => Promise<string | null>;

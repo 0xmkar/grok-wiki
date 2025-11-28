@@ -5,6 +5,10 @@ import dkgEssentialsPlugin from "@dkg/plugin-dkg-essentials";
 import createFsBlobStorage from "@dkg/plugin-dkg-essentials/createFsBlobStorage";
 import examplePlugin from "@dkg/plugin-example";
 import swaggerPlugin from "@dkg/plugin-swagger";
+import myCustomPlugin from "@dkg/plugin-wikipedia-data-scrapper";
+import grokipediaPlugin from "@dkg/plugin-grokipedia-api";
+import createJsonAssetPlugin from "@dkg/plugin-create-json-asset";
+
 //@ts-expect-error No types for dkg.js ...
 import DKG from "dkg.js";
 import { eq } from "drizzle-orm";
@@ -97,7 +101,10 @@ const app = createPluginServer({
   },
   plugins: [
     defaultPlugin,
+    myCustomPlugin,
+    grokipediaPlugin,
     oauthPlugin,
+    createJsonAssetPlugin,
     (_, __, api) => {
       api.use("/mcp", authorized(["mcp"]));
       api.use("/llm", authorized(["llm"]));

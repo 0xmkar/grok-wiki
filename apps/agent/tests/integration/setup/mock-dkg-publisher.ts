@@ -1,5 +1,5 @@
-import { DkgPlugin } from "@dkg/plugins";
-import { z } from "@dkg/plugin-swagger";
+import { DkgPlugin } from "../../../packages/plugins/dist";
+import { z } from "../../../packages/plugin-swagger/dist";
 
 /**
  * Mock DKG Publisher Plugin for API contract testing

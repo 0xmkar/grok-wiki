@@ -1,7 +1,7 @@
 import type {
   CodeConfirmationData,
   OAuthStorageProvider,
-} from "@dkg/plugin-oauth";
+} from "../../../../packages/plugin-oauth/dist";
 
 import { OAuthClientInformationFull } from "@modelcontextprotocol/sdk/shared/auth.js";
 import { AuthorizationParams } from "@modelcontextprotocol/sdk/server/auth/provider.js";

@@ -1,14 +1,14 @@
 import path from "path";
-import { createPluginServer, defaultPlugin } from "@dkg/plugins";
-import { authorized, createOAuthPlugin } from "@dkg/plugin-oauth";
-import dkgEssentialsPlugin from "@dkg/plugin-dkg-essentials";
-import createFsBlobStorage from "@dkg/plugin-dkg-essentials/createFsBlobStorage";
+import { createPluginServer, defaultPlugin } from "../../../packages/plugins/dist";
+import { authorized, createOAuthPlugin } from "../../../packages/plugin-oauth/dist";
+import dkgEssentialsPlugin from "../../../packages/plugin-dkg-essentials/dist";
+import createFsBlobStorage from "../../../packages/plugin-dkg-essentials/dist/createFsBlobStorage";
 import {
   createInMemoryBlobStorage,
   createMockDkgClient,
-} from "@dkg/plugins/testing";
-import examplePlugin from "@dkg/plugin-example";
-import swaggerPlugin from "@dkg/plugin-swagger";
+} from "../../../packages/plugins/dist/testing";
+import examplePlugin from "../../../packages/plugin-example/dist";
+import swaggerPlugin from "../../../packages/plugin-swagger/dist";
 // import dkgPublisherPlugin from "@dkg/plugin-dkg-publisher"; // Disabled for API contract tests - requires MySQL
 import { mockDkgPublisherPlugin } from "./mock-dkg-publisher";
 import { redisManager } from "./redis-manager";
